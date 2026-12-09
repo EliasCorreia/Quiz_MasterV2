@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sss.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nome.com</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="gg">BEM-VINDO AO SISTEMA</h1>
+        <input class="Elias" id="Usuario" name="Usuario" type="text" autocomplete="username" required placeholder="Nome de usuário">
+        <label for="Usuário">Digite seu nome de Usuário</label>
+
+        <input class="Kapolo" id="Senha" name="Senha" type="password" autocomplete="current-password" required placeholder="Senha">
+        <label for="Senha">Digite sua senha</label>
+        <nav class="Botao">
+            <button type="submit" id="bt">Entar</button>
+        </nav>
+        <p id="mensagem"></p> 
+    </div>
+   <script>
+    const botao = document.getElementById("bt")
+
+    botao.addEventListener('click', function (){
+        const usuario = document.getElementById("Usuario").value.trim();
+        const senha = document.getElementById("Senha").value;
+        const mensagem = document.getElementById("mensagem");
+
+        if(usuario === "Elias" && senha === "13s988"){
+            mensagem.textContent = "Bem-Vindo de volta!"
+            mensagem.style.color = "green"
+            setTimeout(function(){
+                window.location.href = "../Futebol/index.html";
+            }, 1000);
+        }
+        else if(usuario === "" || senha === ""){
+            mensagem.textContent = "Digite alguma coisa!"
+        }
+        else{
+            mensagem.textContent = "Usuário ou senha incorretos!"
+            mensagem.style.color = "red"
+        };
+
+
+    });
+   </script>
+</body>
+</html>

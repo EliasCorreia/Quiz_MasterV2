@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    margin-top: 250px;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    min-width: 100vh;
+    gap: 20px;
+    background: linear-gradient(135deg, #0f1026, #1b1235, #101a35);
+    
+}
+
+h1{
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: aqua;
+    margin-top: 0;
+}
+
+
+.container{
+    border: 4px solid #333;
+    border-radius: 13px;
+    width: 300px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: linear-gradient(180deg, #261863, #300774);
+    gap: 8px;
+    min-height: 380px;
+    box-shadow: 0 4px 15px rgba(85, 165, 250, 0.5);
+    margin-top: 0;
+    
+
+}
+
+#resultado{
+    background-color: white;
+    width: 240px;
+    height: 50px;
+    margin: 5px;
+    font-size: 25px;
+    color: black;
+    text-align: right;
+    border: 12px;
+    border-radius: 13px;
+}
+
+.botao{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #c471ed 100%);
+    width: 60px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.botao:hover{
+    background: linear-gradient(135deg, #00e5ff, #a855f7);
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(0, 229, 255, 0.45);
+}
+
+.botao:active{
+    transform: scale(0.92);
+    box-shadow: 0 3px 5px rgba(o, 0, 0, 0.3);
+}
+
+
+
+

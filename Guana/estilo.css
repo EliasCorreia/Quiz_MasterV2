@@ -1,0 +1,184 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    display: flex;
+    padding: 0%;
+    flex-direction: column;
+    background: linear-gradient(120deg, #124735, #2d6a4f, #52b788, #081c15);
+    background-size: 300% 300%; 
+    animation: fundoAnimado 10s ease infinite;
+    background-attachment: fixed;
+}
+
+header{
+    background: linear-gradient(90deg, #123524, #2e8b57, #90ee90, #123524);
+    background-size: 300% 300%;
+    animation: mudarCor 6s ease infinite;
+    border: none;
+    box-shadow: none;
+}
+
+.fotos{
+    width: 60px;
+    height: auto;
+}
+
+.nomes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    margin-top: 40px;
+    color: white;
+    
+}
+
+.Botões{
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    padding: 0;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;   
+    
+}
+
+.Botões button{
+    background: #294b32;
+    color: white;
+    padding: 12px 22px;
+    border: 2px solid #52784b;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.Botões button:hover{
+    background: #d97726;
+    border-color: #f5b041;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25)
+
+}
+
+.Três{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin-top: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.Selvagem{
+    display: flex;
+    padding: 5%;
+    align-items: center;
+    flex-direction: column;
+    font-size: 25px;
+    color: white;
+
+}
+
+p{
+    margin-top: 0;
+    margin: 90px;
+    color: white;
+}
+
+img{
+    display: flex;
+    gap: 15px;
+    width: 500px;
+    height: auto;
+}
+
+.Carousel{
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-direction: row;
+    padding: 10px;
+    box-sizing: border-box;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    stroke-width: none;
+    -ms-overflow-style: none;
+   
+}
+
+
+.Carousel img{
+    width: 350px;
+    height: 500px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    
+    
+}
+
+.Carousel::-webkit-scrollbar{
+    height: 10px;
+}
+
+.Carousel::-webkit-scrollbar-track{
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    margin: 0 20px;
+}
+
+.Carousel::-webkit-scrollbar-thumb{
+    background: white;
+    border-radius: 10px;
+}
+
+.Carousel::-webkit-scrollbar-thumb:hover{
+    background: #d9ffe9;
+}
+
+
+@supports not selector(::-webkit-scrollbar){
+    .Carousel{
+        scrollbar-width: thin;
+        scrollbar-color: white rgba(255, 255, 255, 0.15);
+    }
+}
+
+
+.Doméstico{
+    display: flex;
+    padding: 5%;
+    align-items: center;
+    flex-direction: column;
+    font-size: 25px;
+    color: white;
+}
+
+.F{
+    display: flex;
+    padding: 5%;
+    align-items: center;
+    flex-direction: column;
+    font-size: 25px;
+    color: white;
+}

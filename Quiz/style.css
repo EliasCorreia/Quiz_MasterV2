@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+   background:
+        radial-gradient(
+            ellipse at 10% 25%,
+            rgba(100, 0, 255, 0.40),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 85% 55%,
+            rgba(0, 220, 220, 0.25),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(180, 0, 120, 0.20),
+            transparent 45%
+        ),
+        #080812;
+
+    background-attachment: fixed;
+    color: white;
+ /* background: linear-gradient(to top, #4169e1, #0c0c38);*/
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: aparecer 0.3s ease;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(120, 0, 255, 0.18),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 60%,
+            rgba(0, 200, 255, 0.15),
+            transparent 35%
+        );
+
+    animation: aurora 8s ease-in-out infinite alternate;
+}
+
+@keyframes aurora {
+    0% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+body i {
+  color: aqua;
+  font-size: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.fa-sharp {
+  font-size: 25px;
+}
+
+strong {
+  color: darkviolet;
+  font-size: 20px;
+}
+
+/* CABEÇALHO FLEXÍVEL */
+.cabeca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 10px 2%;
+  background: #2f2ff02a;
+  border-radius: 13px;
+}
+
+h1 {
+  color: #1490c9;
+  text-align: center;
+  margin-top: 52px;
+  padding: 0 15px;
+  font-size: clamp(28px, 5vw, 50px);
+}
+
+/* CATEGORIAS SUPERIORES */
+#cate {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 80px;
+  gap: 25px;
+  padding: 20px;
+}
+
+#fa, #fe, #fi, #fo {
+  background: rgba(31, 32, 71, 0.664);
+  padding: 20px;
+  border-radius: 13px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.123);
+  flex: 1 1 200px;
+  max-width: 100px;
+  text-align: center;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  
+}
+
+#fa:hover, #fe:hover, #fi:hover, #fo:hover {
+    transform: translateY(-8px) scale(1.05);
+
+    background: rgba(0, 150, 255, 0.18);
+
+    border: 1px solid rgba(0, 255, 255, 0.5);
+
+    box-shadow:
+        0 0 15px rgba(0, 255, 255, 0.4),
+        0 0 30px rgba(130, 0, 255, 0.3);
+}
+
+
+#cate i.ativo {
+  color: gold;
+  transform: scale(1.2);
+}
+
+/* ÁREA DO FORMULÁRIO E PONTO (LADO A LADO NO PC, EMPILHADO NO TELEMÓVEL) */
+#pR {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin: 80px auto;
+  width: 90%;
+  max-width: 1000px;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+
+
+  background: rgba(31, 32, 71, 0.35);
+  padding: 40px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+  flex: 1 1 320px;
+  max-width: 450px;
+  animation: aparecer 0.8s ease-in-out ;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+nav:hover {
+  box-shadow: 0 0 25px rgba(0, 220, 255, 0.2);
+}
+
+nav p {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+#ponto {
+  padding: 30px;
+  flex: 1 1 280px;
+  max-width: 350px;
+  color: white;
+  cursor: pointer;
+  margin-left: 100px;
+}
+
+#ponto p {
+  font-size: 20px;
+}
+
+input {
+  width: 100%;
+  height: 42px;
+  border-radius: 13px;
+  margin-bottom: 15px;
+  padding: 7px 12px;
+  background: #232357;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  height: 38px;
+  background: #232357;
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 13px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+#pro{
+  margin-top: 30px;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+}
+
+/* CONTEÚDO E GRELA DE CATEGORIAS */
+.conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.conteudo h1 {
+  color: white;
+  font-size: clamp(24px, 4vw, 35px);
+  margin-top: 0;
+}
+
+.conteudo p {
+  color: #c5c9e8;
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+.categorias {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 750px;
+}
+
+.categoria {
+  background: #1f2047;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #343b75;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.categoria:hover {
+  transform: translateY(-5px);
+  border-color: #00cfff;
+}
+
+.categoria h3, .categoria p {
+  color: white;
+}
+
+.menu-categoria {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-categoria select {
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+}
+
+#categorias {
+  background: #0c0c3810;
+  color: #fff;
+}
+
+#feedback.certo {
+  color: #2e9e4f;
+  font-weight: bold;
+}
+
+#feedback.errado {
+  color: #d63a3a;
+  font-weight: bold;
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+  .cabeca {
+    justify-content: center;
+    text-align: center;
+  }
+
+  #cate {
+    margin-top: 40px;
+  }
+
+  #pR {
+    margin-top: 40px;
+    gap: 20px;
+  }
+
+  nav {
+    padding: 25px;
+  }
+}
+
+/* TELEMÓVEIS */
+@media (max-width: 480px) {
+  .categorias {
+    grid-template-columns: 1fr;
+  }
+
+  #fa, #fe, #fi, #fo {
+    max-width: 100%;
+  }
+
+  nav, #ponto {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .conteudo {
+    padding: 20px 15px;
+  }
+}

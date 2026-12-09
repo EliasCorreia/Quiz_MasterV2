@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-width: 100vh; 
+    margin: 100px;
+    flex-direction: column;
+    display: flex;
+    background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+    color: aqua;
+    gap: 15px;
+    padding: 24px;
+    font-family: "Segeo UI", sytem-ui, sans-serif;
+    justify-content: center;
+    font-family: Roboto; 
+    
+  
+}
+
+.container{
+    align-items: center;
+    justify-content: center;
+    margin: 300px 20px 12px 350px;
+    margin-top: 0;
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(39, 39, 37, 0.2);
+    border-radius: 12px;  
+    padding: 30px 40px;
+    box-shadow: box-shadow rgba(5, 78, 160, 0.685) 0px 0px 0px 2px, rgba(28, 81, 141, 0.774) 0px 4px 6px -1px, rgb(18, 54, 109) 0px 1px 0px inset;;
+    backdrop-filter: blur(120px);
+}
+
+
+
+.gg{
+    text-align: center;
+    font-size: 36px;
+    
+    
+
+}
+
+.Elias {
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+    height: 50px;
+
+    margin: 30px 0;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 10px;
+
+    background: white;
+    color: #222;
+
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+.Elias h1 {
+    font-size: 22px;
+    text-align: center;
+    margin: 0 0 15px;
+    color: #00a995;
+}
+
+
+.Elias input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    font-size: 13px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+.Elias label {
+    font-size: 13px;
+    color: #333;
+}
+
+.Kapolo {
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+    height: 50px;
+    
+    margin: 30px 0;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 10px;
+
+    background: white;
+    color: #222;
+
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.Kapolo h1{
+    font-size: 22px;
+    text-align: center;
+    margin: 0 0 15px;
+    color: #00a995;
+}
+
+.Kapolo input[type="password"]{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    font-size: 13px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.Kapolo label {
+    font-size: 13px;
+    color: #333;
+}
+
+.Botao{
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    padding: 0;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;   
+}
+
+
+.Botao button,
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    padding: 10px 18px;
+    margin-top: 10px;
+
+    background: rgba(0, 165, 165, 0.9);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+.BOTAO button:hover,
+.Botao button:hover,
+button:hover {
+    background: #008f83;
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 165, 165, 0.3);
+}
+
+
+.BOTAO button:active,
+.Botao button:active,
+button:active {
+    transform: scale(0.97);
+}
+

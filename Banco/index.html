@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Banco</title>
+</head>
+<body>
+    <h1>Minha Conta Bancária</h1>
+    <div id="container">
+        <label  for="saque">Quanto você quer retirar?</label>
+        <input id="saque" type="number" placeholder="Valor">
+        <button id="sac">Sacar</button>
+
+      
+        <label class="la"  for="adi">Quanto você quer adicionar?</label>
+        <input id="adi" type="number" placeholder="Adicionar">
+        
+        <button id="ad">Adicionar</button>
+        
+
+    </div>
+    <div id="cont">
+        <p id="or">Orçamento: </p>
+        <p id="valor" >1.000.000</p>
+        <p id="mensagem"></p>
+    </div>
+    <script>
+
+        const noBanco = document.getElementById('valor')
+        const men = document.getElementById('mensagem')
+        const botao = document.getElementById('sac')
+
+        botao.addEventListener('click', function(){
+            const retirar = document.getElementById('saque').value;
+            const verificador = Number(prompt('Digite sua senha'))
+            const saldo = Number(noBanco.textContent.replaceAll('.',''))
+
+            if(verificador !== 1209){
+                men.textContent = 'Senha incorreta!'
+                men.style.color = 'red'
+                alert('Ligando na polícia...')
+                return
+            }
+
+            if(retirar <= 0){
+                men.textContent = 'Digite um valor válido!'
+                men.style.color = 'red'
+                return
+            }
+
+            if(retirar > saldo){
+                men.textContent = 'Saldo insuficiente!'
+                men.style.color = 'red'
+                return
+            }
+
+            const resto = saldo - retirar
+            noBanco.textContent = resto.toLocaleString('pt-br')
+            men.textContent = 'Retirado com sucesso!'
+            men.style.color = 'green'   
+        })
+
+    
+        const adicionar = document.getElementById('ad')
+        adicionar.addEventListener('click', function(){
+
+            const meter = Number(document.getElementById('adi').value);
+            const verificador = Number(prompt('Digite sua senah'))
+            const saldo = Number(noBanco.textContent.replaceAll('.',''))
+
+            if(verificador !== 1209){
+                men.textContent = 'Você não pode adicionar sem senha correta!'
+                men.style.color = 'red'
+                return
+            }
+
+            if(meter <= 0){
+                men.textContent = 'Digite um valor válido!'
+                men.style.color = 'red'
+                return
+            }
+
+            const resultado = meter + saldo
+            noBanco.textContent = resultado.toLocaleString('pt-br')
+            men.textContent = 'Adicionado com sucesso!'
+            men.style.color = 'green'
+ 
+        })
+    </script>
+</body>
+</html>
